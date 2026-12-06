@@ -1,6 +1,6 @@
 @echo off
 if "%~1"=="" (
-  echo Specify day: 1-25
+  echo Specify day: 1-12
   exit /b 1
 )
 
